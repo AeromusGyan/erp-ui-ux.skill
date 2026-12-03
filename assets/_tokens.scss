@@ -1,0 +1,53 @@
+// Default tokens. Replace brand values with the company's, then re-check contrast.
+:root {
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-primary-subtle: #eff6ff;
+
+  --color-success: #166534;
+  --color-success-subtle: #f0fdf4;
+  --color-warning: #92400e;
+  --color-warning-subtle: #fffbeb;
+  --color-danger: #b91c1c;
+  --color-danger-subtle: #fef2f2;
+  --color-info: #075985;
+  --color-info-subtle: #f0f9ff;
+
+  --color-text: #111827;
+  --color-text-muted: #4b5563;
+  --color-bg: #f9fafb;
+  --color-surface: #ffffff;
+  --color-border: #e5e7eb;       // dividers only
+  --color-border-input: #6b7280; // form control outlines
+
+  --font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-md: 0.875rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.25rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --shadow-overlay: 0 10px 30px rgb(0 0 0 / 0.18);
+
+  --control-height: 36px;
+  --row-height: 40px;
+
+  --z-header: 100;
+  --z-overlay: 1000;
+  --z-toast: 1100;
+}
+
+[data-density="comfortable"] {
+  --control-height: 44px;
+  --row-height: 52px;
+}
