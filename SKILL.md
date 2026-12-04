@@ -26,12 +26,19 @@ For a small request ("fix this form"), still use tokens and shared components. I
 | Audit, global change, rollout | `references/global-rollout.md` |
 | Colors, type, spacing, theme | `references/design-system.md` and `assets/_tokens.scss` |
 | Buttons, tables, tabs, dialogs, feedback | `references/components.md` |
+| Shared UI kit: `app-button`, `app-dialog-header`, `app-wrapper` header, form-page patterns (Create PR) | `references/shared-ui-kit.md` |
+| Dialogs: pick-and-return, confirm, states, footer, checklist (Add Items reference) | `references/dialogs.md` |
+| Dropdowns and searchable selects: which component to use, rules, migration | `references/dropdowns.md` |
 | Forms and validation | `references/forms-validation.md` |
 | Page layouts, navigation, flows, module patterns | `references/screens-and-flows.md` |
 
+## Project token and button source
+In pkr-kitchen-frontend the tokens are `src/app/_variables.scss` (`$erp-*`). The Material theme is built from them in `src/styles/_erp-theme.scss`. Button looks come only from the BUTTONS section of `_variables.scss`, through `app-button`. `assets/_tokens.scss` in this skill is a starting default only: do not add a second token file.
+
 ## Always
 - No new hard-coded colors, sizes or z-index values; use tokens.
-- Reuse the shared component before building or styling another.
+- Every button is `app-button`. Restyle buttons by changing a BUTTONS token, never by styling the page or its container.
+- Reuse the shared component before building or styling another. For any dropdown with search, use `app-mat-form-select-filter` (see `references/dropdowns.md`). Do not write custom search or `filtered*` code for a select.
 - Meaning is never shown by color alone.
 - Every data view has loading, empty, error and no-permission states.
 - UI work does not silently change business logic, API contracts, permissions, field names or calculations. Ask first.
