@@ -10,8 +10,8 @@ One primary button per view or dialog. Secondary outlined, tertiary text, destru
 ## Data table (the core ERP component)
 Server-side pagination, sort and filter; sticky header and key column; column show/hide; row actions (up to two visible, rest in a menu); bulk actions on selection with the count shown; filters visible as removable chips with "Clear all"; filters kept on return from a detail page; export where permitted; totals clearly labelled as page or all results.
 
-## Tabs
-For sibling views of one record. Keep to about seven. Reflect the active tab in the URL, lazy load content, show counts or error markers, and do not lose unsaved input when switching.
+## Tabs and step tabs
+One tab design for the whole app: a full-width segmented bar with a number (for ordered steps), an icon and a label on each segment, as in the Employee Details page. Use it for steps and for sibling views of one record. Keep to about seven segments. The URL shows the current tab, content loads when opened, locked steps are disabled with a hint, and unsaved input is guarded when switching. Full markup, states, and migration status: `references/tabs.md`. Do not use `mat-tab-group`, custom tab menus, `mat-stepper` or Bootstrap `nav-tabs` in new screens.
 
 ## Dialogs and drawers
 | Need | Use |
